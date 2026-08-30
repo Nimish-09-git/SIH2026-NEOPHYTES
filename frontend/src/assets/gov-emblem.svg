@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100%" height="100%">
+  <!-- Outer Gold/Orange Concentric Authority Rings -->
+  <circle cx="50" cy="50" r="46" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5" />
+  <circle cx="50" cy="50" r="41" stroke="#D97706" stroke-width="1.2" stroke-dasharray="2.5 1.5" />
+  <circle cx="50" cy="50" r="37" fill="#0B1F3A" stroke="#EA580C" stroke-width="1.5" />
+
+  <!-- Symmetrical Trust Accents / Stars on Outer Rim -->
+  <path d="M50 15 L51.2 18 L54.5 18 L51.8 20 L52.8 23 L50 21.2 L47.2 23 L48.2 20 L45.5 18 L48.8 18 Z" fill="#EA580C" />
+  <path d="M50 85 L51.2 82 L54.5 82 L51.8 80 L52.8 77 L50 78.8 L47.2 77 L48.2 80 L45.5 82 L48.8 82 Z" fill="#EA580C" />
+
+  <!-- Lateral Trust Dots -->
+  <circle cx="18" cy="50" r="1.5" fill="#EA580C" />
+  <circle cx="82" cy="50" r="1.5" fill="#EA580C" />
+  <circle cx="27" cy="27" r="1.2" fill="#D97706" />
+  <circle cx="73" cy="27" r="1.2" fill="#D97706" />
+  <circle cx="27" cy="73" r="1.2" fill="#D97706" />
+  <circle cx="73" cy="73" r="1.2" fill="#D97706" />
+
+  <!-- Inner Subtle Halo Ring -->
+  <circle cx="50" cy="50" r="28" fill="#132B4F" stroke="#3B82F6" stroke-width="0.8" opacity="0.6" />
+
+  <!-- Central Auspicious Lamp / Diya Base (Governance Pedestal) -->
+  <path d="M36 68 L64 68 L60 62 L40 62 Z" fill="#EA580C" stroke="#F59E0B" stroke-width="1" />
+  <path d="M42 62 L58 62 L56 56 L44 56 Z" fill="#F59E0B" />
+  <path d="M30 56 C30 56 36 60 50 60 C64 60 70 56 70 56 C70 52 64 48 50 48 C36 48 30 52 30 56 Z" fill="#EA580C" stroke="#F59E0B" stroke-width="1.2" />
+
+  <!-- Radiating Rays of Wisdom & Integrity -->
+  <path d="M50 22 L50 26" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M38 27 L41 30" stroke="#F59E0B" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M62 27 L59 30" stroke="#F59E0B" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M32 37 L36 38" stroke="#F59E0B" stroke-width="1" stroke-linecap="round" />
+  <path d="M68 37 L64 38" stroke="#F59E0B" stroke-width="1" stroke-linecap="round" />
+
+  <!-- Central Eternal Lamp Flame (Gold/Orange Jyoti of Knowledge & Governance) -->
+  <!-- Outer Flame Aura -->
+  <path d="M50 27 C44 35 40 42 43 49 C45 52 47 54 50 54 C53 54 55 52 57 49 C60 42 56 35 50 27 Z" fill="#EA580C" opacity="0.9" />
+  <!-- Inner Bright Golden Core -->
+  <path d="M50 31 C46 37 43 43 45 48 C46.5 51 48 52 50 52 C52 52 53.5 51 55 48 C57 43 54 37 50 31 Z" fill="#FBBF24" />
+  <!-- Inner White-Hot Center -->
+  <path d="M50 37 C48 41 47 45 48 48 C48.8 50 49.5 50.5 50 50.5 C50.5 50.5 51.2 50 52 48 C53 45 52 41 50 37 Z" fill="#FFFFFF" />
+</svg>
